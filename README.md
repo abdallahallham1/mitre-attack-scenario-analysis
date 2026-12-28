@@ -59,7 +59,7 @@ This project helped develop practical understanding of:
 
 The complete analysis, including scenario explanations, classification reasoning, reference tables, and official MITRE ATT&CK references, is available in:
 
-`report/MITRE_ATTACK_Task_Analysis.pdf`
+[Download the MITRE ATT&CK analysis (PDF)](MITRE_ATTACK_Task_Analysis.pdf)
 
 ## References
 
